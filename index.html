@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>header creation</title>
+  
+    <style>
+        *{
+padding: 0px;
+margin:0px ;
+}
+body{
+    background-color: rgb(65, 180, 49);
+}
+header{
+    display: flex;
+    justify-content:space-between ;
+    align-content: center;
+    padding: 20px ;
+   background-color: rgb(235, 221, 214);
+    position: relative;
+    height: 70px;
+}
+.logo{
+    cursor: pointer;
+        font-size: 30px;
+        text-transform: uppercase;
+         color: rgb(3, 6, 7); 
+         font-weight: bolder;  
+         margin-top: 15px;
+}
+link{
+     list-style: none;
+     color: aliceblue;
+    font-size: larger;
+}
+.link li{
+    display: inline-block;
+    padding: 8px 50px;
+    font-size: 25px;
+    color: white;
+    margin-top: 10px;
+}
+
+.banner{
+   height: 400px;
+   width: 100%;
+   background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOqPn8ciBbeWsfNg_Csq68AF7onKwLpPVB8Q&s");
+   background-size: cover;
+   position: relative;
+}
+div h1{
+    color:rgb(248, 243, 244) ;
+    position: absolute;
+    top:60%;
+    left: 37%;
+   
+}
+div h3{
+    color:rgb(235, 229, 236);
+    position:absolute;
+    top:72%;
+    left:43%;
+    font-size: 20px;
+}
+.proImage
+{
+    height:200px;
+    width:200px;
+    border-radius:1000px;
+    box-shadow: 0 0 8px 7px;
+    position:absolute;
+    left:400px;
+    top: 30px;
+    background-image: url("file:///C:/Users/User/Downloads/WhatsApp%20Image%202025-08-24%20at%2012.38.54%20PM.jpeg");
+    background-size: cover;
+   }
+  .df{
+    color: aliceblue;
+    font-size: larger;
+    position: absolute;
+    top: 80%;
+    left: 20%;
+  }
+.link li a.active{
+    color: rgb(227, 13, 13);
+    font-family: initial;
+          font-size: 25px;
+
+}
+.muthu{
+    color: rgb(10, 12, 12);
+        font-size: 25px;
+    font-family: initial;
+}
+    </style>
+<body>
+      <!-- Navbar -->
+    <header>
+      <div class="logo">MUTHUVEL</div>
+        <web>
+            <ul class="link">
+                <li><a  class="active" href="file:///C:/Users/User/Desktop/uiux%20design/css/box%20shadow/july%2024%20header.html">HOME</a></li>
+                
+                <li><a  class="muthu" href="file:///C:/Users/User/Pictures/Screenshots/Screenshot%202025-09-02%20180006.png">ABOUT</a></li>
+                <li><a class="muthu" href="file:///C:/Users/User/Pictures/Screenshots/Screenshot%202025-09-02%20175613.png">PROJECTS</a></li>
+                <li><a  class="muthu"href="file:///C:/Users/User/Downloads/White%20and%20Green%20Simple%20Student%20CV%20Resume_20250902_143626_0000%20(1).png">SKILL</a></li>
+            </ul>
+       
+        </web>
+    </header>
+    <div class="banner">
+        <h1>HI i,am muthu vel </h1>
+<h3>  UI/UX Designer</h3> 
+         <div class="proImage"> </div>
+       <div class="df">  My goal is to bridge design and technology to deliver better user experiences.
+    </div>
+    </div>
